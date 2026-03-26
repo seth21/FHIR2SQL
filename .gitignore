@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# SQLite Databases
+fhir.db
+
+# Data folder (except sample file)
+data/*
+!data/sample_bundle.json
+
+# OS
+.DS_Store
+Thumbs.db

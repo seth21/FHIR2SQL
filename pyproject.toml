@@ -1,0 +1,22 @@
+[project]
+name = "fhir2sql"
+version = "0.1.0"
+description = "Parse FHIR R4 bundles and load into SQLite"
+requires-python = ">=3.10"
+dependencies = [
+    "sqlalchemy>=2.0.0",
+    "click>=8.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+fhir2sql = "fhir2sql.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
